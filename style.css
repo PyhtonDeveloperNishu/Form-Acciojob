@@ -1,0 +1,66 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+body{
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* min height means*/
+}
+.form{
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap:20px
+
+}
+.field{
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap:6px;
+}
+.field input{
+  background: transparent;
+  border: none;
+  padding: 6px 0;
+  font-size: 1rem;
+  outline: none;
+}
+
+.field .underline{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  width:100%;
+  background:#555;
+  transition:0.2 ease;
+}
+.field input:focus {
+  background-color:#fff;
+}
+.field span{
+  background-color: #fff;
+  height: 2px;
+}
+
+.radio_button{
+   display: flex;
+   background-color: transparent;
+   gap: 10px;
+}
+.checkbox{
+  display: flex;
+  gap:10px;
+}
+button{
+  width: 25%;
+  padding: 10px;
+}
